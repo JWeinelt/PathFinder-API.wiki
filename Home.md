@@ -1,5 +1,3 @@
-# PathFinder API
-
 **Command Parsing Made Simple for Minecraft Mods**
 
 PathFinder API is a **lightweight, modular tool** designed to help Minecraft mod developers manage and parse command data. Whether you want to provide **static suggestions** or enable **dynamic, real-time suggestions** in your mods, PathFinder is your starting point.
