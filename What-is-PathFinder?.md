@@ -1,5 +1,3 @@
-## What is PathFinder?
-
 **PathFinder** is a **dedicated command parsing API** for Minecraft mods. Its primary purpose is to **structure and manage command data** so that it can be used by external systems or user interfaces, such as the **Ultimate Backport Mod**, which provides the actual command suggestion UI.
 
 Key points:
